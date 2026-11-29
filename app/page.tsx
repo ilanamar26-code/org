@@ -12,7 +12,7 @@ export default function HomePage() {
   return (
     <div>
       {/* 1. Opening */}
-      <KenBurnsHero src={ob.images.hero} alt="An Orlinski Bay villa at dusk, Amoni">
+      <KenBurnsHero src="/images/amoni/concept-facets-rock.jpg" alt="Faceted stone meeting the natural rock of Amoni" shade>
         <div className="mx-auto flex h-full max-w-screen-2xl flex-col justify-end px-6 pb-14 md:px-12 md:pb-20">
           <p className="eyebrow !text-sand">Orlinski Realty Group presents</p>
           <h1 className="mt-4 font-heading text-[clamp(4rem,13vw,13rem)] font-light leading-[0.85] tracking-[-0.01em] text-white">

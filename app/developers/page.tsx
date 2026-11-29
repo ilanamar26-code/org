@@ -43,7 +43,7 @@ const steps = [
 export default function DevelopersPage() {
   return (
     <div>
-      <KenBurnsHero src="/images/amoni/concept-facets-rock-wide.jpg" alt="Faceted stone meeting the natural rock" shade>
+      <KenBurnsHero src="/textures/stone-anthracite.jpg" alt="Faceted stone, the signature of Orlinski Realty Group">
         <div className="mx-auto flex h-full max-w-screen-2xl flex-col justify-end px-6 pb-14 md:px-12 md:pb-20">
           <p className="eyebrow !text-sand">For developers, worldwide</p>
           <h1 className="mt-5 max-w-4xl font-heading text-[clamp(3rem,8vw,7.5rem)] font-light leading-[0.92] text-white">

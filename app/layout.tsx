@@ -50,13 +50,13 @@ export const metadata: Metadata = {
     description: 'Orlinski Realty Group presents Orlinski Bay, signature villas at Amoni, on the Greek coast.',
     type: 'website',
     locale: 'en_US',
-    images: [{ url: '/og-orlinski-bay.jpg', width: 1200, height: 630, alt: 'Orlinski Bay, Amoni' }],
+    images: [{ url: '/og-orlinski-bay-v2.jpg', width: 1200, height: 630, alt: 'Orlinski Bay, Amoni' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Orlinski Bay · Villas signed by Richard Orlinski',
     description: 'Orlinski Realty Group presents Orlinski Bay, signature villas at Amoni, on the Greek coast.',
-    images: ['/og-orlinski-bay.jpg'],
+    images: ['/og-orlinski-bay-v2.jpg'],
   },
   robots: {
     index: true,
